@@ -42,3 +42,9 @@
 - Quantile-Quantile Plot (QQ-plot)
 
 - Scatter Plot, Pairwise Scatter Plot 
+
+###  Data Similarity ###
+
+- Similarity for Normal and Binary Attributes
+
+- Similarity for Ordinal, Numeric, Mixed Attributes
