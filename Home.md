@@ -15,4 +15,4 @@
 
 ### Data Mining Pipe Line ###
 
-Data Understanding <-> Data pre-Processing <-> Data Warehousing <-> Data modelling <-> Pattern Evaluation 
+Data Understanding <-> Data pre-Processing <-> Data Warehousing <-> Data Modelling <-> Pattern Evaluation 
