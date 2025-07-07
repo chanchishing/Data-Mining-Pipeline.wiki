@@ -18,3 +18,5 @@
     - Positive Skew, Negative Skew, Symmetrical
 
   - Dispersion
+
+    - Range, Quartiles (Q1-25%,Q3-75%), IQR($\frac{Q3-Q1}{2}$), Variance(standard deviation)
