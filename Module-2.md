@@ -30,3 +30,15 @@
   - Whiskers $1.5 \times IQR$ (default of Python ```matplotlib```)
 
   - Outliers 
+
+- Histogram
+  
+  - x:bin grouping, y:frequency
+
+- Quantile Plot
+
+  - x:percent, y:quantile
+
+- Quantile-Quantile Plot (QQ-plot)
+
+- Scatter Plot, Pairwise Scatter Plot 
