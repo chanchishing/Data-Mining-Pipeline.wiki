@@ -11,4 +11,4 @@
 
 ##  Data Statistics ##
 - Categorical: % of each value
-- Numeric: Central tendency (Mean, Median, Mode, Midrange), dispersion
+- Numeric: Central tendency (Mean, Median, Mode, Midrange $\frac{Max-Min}{2}$), dispersion
