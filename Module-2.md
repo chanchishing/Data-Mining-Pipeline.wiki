@@ -20,3 +20,13 @@
   - Dispersion
 
     - Range, Quartiles (Q1-25%,Q3-75%), IQR($\frac{Q3-Q1}{2}$), Variance(standard deviation)
+
+###  Data Visualization ###
+
+- Boxplot
+
+  - Box(Q1,Q2,Q3,IQR)
+
+  - Whiskers $1.5 \times IQR$ (default of Python ```matplotlib```)
+
+  - Outliers 
