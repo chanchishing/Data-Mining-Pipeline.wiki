@@ -5,4 +5,10 @@
 - Data visualization
 - Data  similarity
 
+##  Data Attributes Types ##
+- Categorical (Nominal, Binary, Ordinal)
+- Numeric (Discrete, Continuous)
 
+##  Data Statistics ##
+- Categorical: % of each value
+- Numeric: Central tendency (Mean, Median, Mode, Midrange), dispersion
