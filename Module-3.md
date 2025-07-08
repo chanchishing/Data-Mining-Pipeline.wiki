@@ -94,4 +94,18 @@
 
    - Supervised Discretization  (with pre-determined class labels)
      - Entropy-based interval splitting (lower entropy mean "purer" class distribution)
-     - $\chi^2$ analysis-based interval merging (lower $\chi^2$ means class interval is independent)
+     - $\chi^2$ analysis-based interval merging (lower $\chi^2$ means class intervals are independent to each other)
+
+### Data Reduction ###
+
+Reduce data size to make it more efficient to run
+
+- Dimensionality reduction: reduce no. of attributes (only use attributes that are informative) 
+    - Forward selection: keep adding (most informative) attributes
+    - Backward elimination: keep removing (least informative) attributes
+    - Feature engineering: use domain knowledge, decision tree induction
+    - Principle Component Analysis (PCA): transform multi-dimensional data to a fewer dimension by using the first few orthogonal vectors(principle components) identified from the data
+    - Wavelet Transformation: mathematical method used to analyze signals by breaking them down into different frequency components and only stores the strongest wavelet coefficients
+
+
+- Numerosity reduction: reduce no. of data objects (rows)
