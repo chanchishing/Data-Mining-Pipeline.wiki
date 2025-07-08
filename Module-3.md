@@ -1,5 +1,5 @@
 ## Data Preprocessing ##
-Prepare your data so that they are ready suitable for downstream analysis
+Prepare your data so that they are ready for downstream analysis
 
 ### Potential Issues with Data ###
 - Missing
