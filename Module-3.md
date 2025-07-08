@@ -47,7 +47,9 @@
 
 - Nominal attributes: chi-square test
 
-  $\chi_{(r-1)\ (c-1)}^2=\sum_{i=1}^c \sum_{i=1}^r \dfrac {(o_{ij}-e_{ij})^2} {e_{ij}} $
+  $\chi_{df=(r-1)\ (c-1)}^2=\sum_{i=1}^c \sum_{i=1}^r \dfrac {(o_{ij}-e_{ij})^2} {e_{ij}}$
+ 
+  $c$ and $r$ are no. of rows and columns count of confusion table
  
   The chi-square statistic is used to calculate a p-value. The p-value represents the probability of observing the data (or more extreme data) if the variables were truly independent. A small p-value (typically less than 0.05) suggests that the observed relationship is not likely due to chance, and we reject the null hypothesis of independence (**not corelated**). 
 
