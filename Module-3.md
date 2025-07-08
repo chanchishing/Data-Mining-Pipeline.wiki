@@ -38,3 +38,9 @@
 - Combines data from multiple sources
   - Entity identification (e.g. users, items)
   - Redundant data (e.g. correlation analysis)
+
+### Correlation Analysis ###
+
+- Numerical Attributes: Correlation Coefficient
+
+  $r_{A,B}= \dfrac{\sum_{i=1}^N(a_i-\overline{A})(b_i-\overline{B})}{N\ \sigma_A\ \sigma_B}=\dfrac{\sum_{i=1}^N(a_i)(b_i)-N\ \overline{A}\ \overline{B}}{N\ \sigma_A\ \sigma_B}$
