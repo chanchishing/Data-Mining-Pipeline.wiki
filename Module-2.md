@@ -57,5 +57,7 @@
         |     | B=Y | B=N | sum |
         |-----|-----|-----|-----|
         |A=Y  | q   |  r  | q+r |
+        |A=N  | s   |  t  | s+t |
+        |sum  | q+s |  r+t| s+t |
 
 - Similarity for Ordinal, Numeric, Mixed Attributes
