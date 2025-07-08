@@ -71,3 +71,8 @@
     - Normalize rank score $z=\frac{r-1} {max_{rank}-1}$, $z$ is between 0 and 1
     - Use difference of normalized rank score to determine similarity between attributes
 
+- Similarity for Numeric Attributes
+    - dissimilarity can be measured by **Minkowski distance**(l_p norm)
+
+      $d(i,j)=\left(\left|x_{i1} - x_{j1}\right|^p + \left|x_{i2} - x_{j2}\right|^p + \cdots + \left|x_{in} - x_{jn}\right|^p \right)^{\frac{1}{p}}$
+
