@@ -64,6 +64,9 @@
 
         - If Symmetric variable, $d(i,j)=\frac{r+s}{q+r+s+t}$
 
-        - If Asymmetric variable, $d(i,j)=\frac{r+s}{q+r+s}$, where we encode 'Y' is the case we are interested and the 'N' case as the norm (dominant in number) case
+        - If Asymmetric variable, $d(i,j)=\frac{r+s}{q+r+s}$, where we encode 'Y' is the case we are interested and the 'N' case as the norm (usually dominant in number) case
+
+        - If Asymmetric variable, $s(i,j)=\frac{q}{q+r+s}=1-d(i,j)$, $s(i,j)$ is also known as **Jaccard Coefficient**
+
 
 - Similarity for Ordinal, Numeric, Mixed Attributes
