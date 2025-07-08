@@ -80,4 +80,4 @@
 
 - z-score normalization (Standardization)
 
-  $v'=\dfrac{v-mean}{standard deviation}$
+  $v'=\dfrac{v-mean}{standard\ deviation}$
