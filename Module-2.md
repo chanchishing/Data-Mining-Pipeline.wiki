@@ -63,6 +63,7 @@
         |sum  | q+s |  r+t| s+t |
 
         If Symmetric variable, $d(i,j)=\frac{r+s}{q+r+s+t}$
+
         If Asymmetric variable, $d(i,j)=\frac{r+s}{q+r+s}$
 
 - Similarity for Ordinal, Numeric, Mixed Attributes
