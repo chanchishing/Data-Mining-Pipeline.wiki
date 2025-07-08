@@ -34,3 +34,7 @@
     statistical analysis, visualization (e.g. scatter plot)
 
 
+## Data Integration ##
+- Combines data from multiple sources
+  - Entity identification (e.g. users, items)
+  - Redundant data (e.g. correlation analysis)
