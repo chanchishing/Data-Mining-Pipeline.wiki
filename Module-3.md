@@ -1,4 +1,5 @@
 ## Data Preprocessing ##
+Prepare your data so that they are ready suitable for downstream analysis
 
 ### Potential Issues with Data ###
 - Missing
@@ -122,3 +123,5 @@ Reduce data size to make it more efficient to run and analyzed
           - Random sampling wihtout replacement
           - Cluster sampling (only sample from a sub-class)
           - Stratified sampling (make sure every sub-class is sampled/represented)
+
+    - Aggregation/Histogram bucket/Clustering: combine multiple data points into one data point (e.g. group by state, group by age range)
