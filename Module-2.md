@@ -86,3 +86,9 @@
 
       - $A,B$: vector form of two data points
       - $cos(\theta)$ is between -1 and 1. The more $cos(\theta)$ closer to zero, A and B are more similar.
+
+- Sequential Data, Time Series
+    - Euclidean distance matching (same Date/time period attribute)
+    - Dynamic Time wrapping matching
+    - Minimum jump cost
+
