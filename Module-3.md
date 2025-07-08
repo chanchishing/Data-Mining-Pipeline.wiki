@@ -85,3 +85,4 @@
 ### Discretization ###
 
 - Continuous => intervals
+- Split or merge
