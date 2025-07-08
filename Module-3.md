@@ -25,4 +25,12 @@
 
 
 - Inconsistent: Resolve inconsistencies
+  - Semantic-based checking
+
+    Metadata, attribute relationships (e.g. age vs DOB)
+
+  - Data understanding
+
+    statistical analysis, visualization (e.g. scatter plot)
+
 
