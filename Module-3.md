@@ -72,4 +72,12 @@
 
   $v'=\dfrac{v-min}{max-min} \ (max'-min')+min'$
 
+- Mean normalization
 
+  $v'=\dfrac{v-mean}{max-min}$
+
+  mean value will be scaled to zero, scaled +ve value are data points above mean; scaled -ve value are data points below mean 
+
+- z-score normalization (Standardization)
+
+  $v'=\dfrac{v-mean}{standard deviation}$
