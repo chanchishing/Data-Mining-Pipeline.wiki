@@ -82,4 +82,7 @@
     
     - **Cosine Similarity/Angular Similarity** 
 
-      $cos(\theta)=cos(A,B)=\frac{A \cdot B}{\left|A\right|\ \left|B\right|}=$
+      $cos(\theta)=cos(A,B)=\frac{A \cdot B}{\left|A\right|\ \left|B\right|}=\frac{\sum_i A_iB_i}{\sqrt{\sum_i A_i^2}\sqrt{\sum_i B_i^2}}$
+
+      - $A,B$: vector form of two data points
+      - $cos(\theta)$ is between -1 and 1 the more $cos(\theta)$ closer to zero, the more A and B are similar.
