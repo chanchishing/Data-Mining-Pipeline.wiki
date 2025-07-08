@@ -45,7 +45,7 @@
 
   $r_{A,B}= \dfrac{\sum_{i=1}^N(a_i-\overline{A})(b_i-\overline{B})}{N\ \sigma_A\ \sigma_B}=\dfrac{\sum_{i=1}^N(a_i)(b_i)-N\ \overline{A}\ \overline{B}}{N\ \sigma_A\ \sigma_B}$
 
-- Nominal attributes: chi-square test [details](https://github.com/chanchishing/Statistics-Class/wiki/Test-For-Homogeneity-and-Independence)
+- Nominal attributes: chi-square test [More Details on test of Indepenence](https://github.com/chanchishing/Statistics-Class/wiki/Test-For-Homogeneity-and-Independence)
 
   $\chi_{df=(r-1)\ (c-1)}^2=\sum_{i=1}^c \sum_{i=1}^r \dfrac {(o_{ij}-e_{ij})^2} {e_{ij}}$
  
