@@ -62,10 +62,12 @@
         |**sum**  | q+s |  r+t| s+t |
 
         - If Symmetric variable, $d(i,j)=\frac{r+s}{q+r+s+t}$
-
         - If Asymmetric variable, $d(i,j)=\frac{r+s}{q+r+s}$, where we encode 'Y' is the case we are interested and the 'N' case as the norm (usually dominant in number) case
-
         - If Asymmetric variable, $s(i,j)=\frac{q}{q+r+s}=1-d(i,j)$, $s(i,j)$ is also known as **Jaccard Coefficient**
 
 
-- Similarity for Ordinal, Numeric, Mixed Attributes
+- Similarity for Ordinal Attributes
+    - Encode ordinal rank $r \in \\{1,\cdots,max_{rank}\\}$
+    - Normalize rank score $z=\frac{r-1} {max_{rank}-1}$, $z$ is between 0 and 1
+    - Use difference of rank score to determine similarity
+
