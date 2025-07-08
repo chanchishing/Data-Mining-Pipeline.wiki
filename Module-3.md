@@ -116,3 +116,9 @@ Reduce data size to make it more efficient to run and analyzed
         - Do not assume a cetain model
         - Use fewer/smaller data representations
 
+    - Sampling
+        - Select representative subset of data points, there are different sampling methods for differen scenaarios
+          - Random sampling with replacement
+          - Random sampling wihtout replacement
+          - Cluster sampling (only sample from a sub-class)
+          - Stratified sampling (make sure every sub-class is sampled/represented)
