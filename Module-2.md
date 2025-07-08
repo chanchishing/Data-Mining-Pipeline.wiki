@@ -67,7 +67,7 @@
 
 
 - Similarity for Ordinal Attributes
-    - Encode ordinal rank $r \in \\{1,\cdots,max_{rank}\\}$
+    - Encode ordinal rank to rank score according to rank order $r \in \\{1,\cdots,max_{rank}\\}$
     - Normalize rank score $z=\frac{r-1} {max_{rank}-1}$, $z$ is between 0 and 1
     - Use difference of rank score to determine similarity
 
