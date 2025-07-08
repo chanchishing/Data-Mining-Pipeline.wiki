@@ -58,9 +58,9 @@
 
         |     | B=Y | B=N | sum |
         |-----|-----|-----|-----|
-        |A=Y  | q   |  r  | q+r |
-        |A=N  | s   |  t  | s+t |
-        |sum  | q+s |  r+t| s+t |
+        |**A=Y**  | q   |  r  | q+r |
+        |**A=N**  | s   |  t  | s+t |
+        |**sum**  | q+s |  r+t| s+t |
 
         If Symmetric variable, $d(i,j)=\frac{r+s}{q+r+s+t}$
 
