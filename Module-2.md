@@ -41,7 +41,7 @@
 
 - Object Similarity/Dissimilarity
   - Object matrix: n rows of object x p columns of attributes
-  - Similarity/Dissimilarity matrix: n rows of object x n columns of matrix, each entry is $d(i,j)$ or $ds(i,j)$ to denote similarity or dissimilarity
+  - Similarity/Dissimilarity matrix: n rows of object x n columns of matrix, each entry is $s(i,j)$ or $d(i,j)$ to denote similarity or dissimilarity
 
 - Similarity for Norminal Attributes
 
