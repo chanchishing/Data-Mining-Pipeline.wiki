@@ -45,6 +45,18 @@
 
 ###  Data Similarity ###
 
+- Object Similarity/Dissimilarity
+
+  - Object matrix: n rows of object x p columns of attributes
+
+  - Similarity/Dissimilarity matrix: n rows of object x n columns of matrix, each entry is $d(i,j)$ or $ds(i,j)$ to denote similarity or dissimiralrity
+
 - Similarity for Normal and Binary Attributes
+
+ - Nominal Attributes
+
+- Similarity $d(i,j)=1$ if $i=j$; otherwise $d(i,j)=0$
+- Dissimilarity $ds(i,j)=0$ if $i \ne j$; otherwise $d(i,j)=0$
+   
 
 - Similarity for Ordinal, Numeric, Mixed Attributes
