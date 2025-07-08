@@ -79,4 +79,7 @@
       - $p=1$: Manhattan distance
       - $p=2$: Euclidean distance
     - Minkowski distance is always positive and obeys is triangular inequality : $d(i,j) \le d(i,k) + d(k,j)$
-     
+    
+    - **Cosine Similarity/Angular Similarity** 
+
+      $cos(\theta)=cos(A,B)=\frac{A \cdot B}{\left|A\right|\ \left|B\right|}=$
