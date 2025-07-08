@@ -54,10 +54,15 @@
     - if the Attribute is Symmetric (equal chance of Y or N), Similarity can be calculated same as Nominal Attributes or using **Hamming Distance**, the number of attributes at which the values are different, smaller Hamming Distance the data objects are more similar.
     - if the Attribute is Asymmetric (not equal chance of Y or N),
 
+        Given
+
         |     | B=Y | B=N | sum |
         |-----|-----|-----|-----|
         |A=Y  | q   |  r  | q+r |
         |A=N  | s   |  t  | s+t |
         |sum  | q+s |  r+t| s+t |
+
+        If Symmetric variable, $d(i,j)=\frac{r+s}{q+r+s+t}$
+        If Asymmetric variable, $d(i,j)=\frac{r+s}{q+r+s}$
 
 - Similarity for Ordinal, Numeric, Mixed Attributes
