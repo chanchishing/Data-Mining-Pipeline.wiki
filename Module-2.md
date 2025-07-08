@@ -62,8 +62,8 @@
         |**A=N**  | s   |  t  | s+t |
         |**sum**  | q+s |  r+t| s+t |
 
-        If Symmetric variable, $d(i,j)=\frac{r+s}{q+r+s+t}$
+        - If Symmetric variable, $d(i,j)=\frac{r+s}{q+r+s+t}$
 
-        If Asymmetric variable, $d(i,j)=\frac{r+s}{q+r+s}$, where we encode 'Y' is the case we are interested and the 'N' case as the norm (dominant in number) case
+        - If Asymmetric variable, $d(i,j)=\frac{r+s}{q+r+s}$, where we encode 'Y' is the case we are interested and the 'N' case as the norm (dominant in number) case
 
 - Similarity for Ordinal, Numeric, Mixed Attributes
