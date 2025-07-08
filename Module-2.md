@@ -75,4 +75,8 @@
     - dissimilarity can be measured by **Minkowski distance**(l_p norm)
 
       $d(i,j)=\left(\left|x_{i1} - x_{j1}\right|^p + \left|x_{i2} - x_{j2}\right|^p + \cdots + \left|x_{in} - x_{jn}\right|^p \right)^{\frac{1}{p}}$
-
+ 
+      - $p=1$: Manhattan distance
+      - $p=2$: Euclidean distance
+    - Minkowski distance is always positive and obeys is triangular inequality : $d(i,j) \le d(i,k) + d(k,j)$
+     
