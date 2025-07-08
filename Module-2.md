@@ -10,33 +10,27 @@
 - Numeric (Discrete, Continuous)
 
 ###  Data Statistics ###
-- Categorical: % of each value
-- Numeric: 
-   
-  - Central tendency (Mean, Median, Mode, Midrange $\frac{Max-Min}{2}$)
 
+- Categorical: % of each value
+
+- Numeric: 
+  - Central tendency (Mean, Median, Mode, Midrange $\frac{Max-Min}{2}$)
     - Positive Skew, Negative Skew, Symmetrical
 
   - Dispersion
-
     - Range, Quartiles (Q1-25%,Q3-75%), IQR($\frac{Q3-Q1}{2}$), Variance(standard deviation)
 
 ###  Data Visualization ###
 
 - Boxplot
-
   - Box(Q1,Q2,Q3,IQR)
-
   - Whiskers $1.5 \times IQR$ (default of Python ```matplotlib```)
-
   - Outliers 
 
 - Histogram
-  
   - x:bin grouping, y:frequency
 
 - Quantile Plot
-
   - x:percent, y:quantile
 
 - Quantile-Quantile Plot (QQ-plot)
@@ -46,17 +40,14 @@
 ###  Data Similarity ###
 
 - Object Similarity/Dissimilarity
-
   - Object matrix: n rows of object x p columns of attributes
-
-  - Similarity/Dissimilarity matrix: n rows of object x n columns of matrix, each entry is $d(i,j)$ or $ds(i,j)$ to denote similarity or dissimiralrity
+  - Similarity/Dissimilarity matrix: n rows of object x n columns of matrix, each entry is $d(i,j)$ or $ds(i,j)$ to denote similarity or dissimilarity
 
 - Similarity for Normal and Binary Attributes
 
  - Nominal Attributes
-
-- Similarity $d(i,j)=1$ if $i=j$; otherwise $d(i,j)=0$
-- Dissimilarity $ds(i,j)=0$ if $i \ne j$; otherwise $d(i,j)=0$
-   
+   - Similarity $d(i,j)=1$ if $i=j$; otherwise $d(i,j)=0$, diagonal of Similarity Matrix will be always 1
+   - Dissimilarity $ds(i,j)=1$ if $i \ne j$; otherwise $ds(i,j)=0$, , diagonal of Dissimilarity Matrix will be always 0
+   - Customized Similarity, e.g. white is similar to silver but not similar to red. Customized Similarity may applicable depends on different application settings
 
 - Similarity for Ordinal, Numeric, Mixed Attributes
