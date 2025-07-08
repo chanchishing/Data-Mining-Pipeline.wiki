@@ -98,7 +98,7 @@
 
 ### Data Reduction ###
 
-Reduce data size to make it more efficient to run
+Reduce data size to make it more efficient to run and analyzed
 
 - Dimensionality reduction: reduce no. of attributes (only use attributes that are informative) 
     - Forward selection: keep adding (most informative) attributes
@@ -109,3 +109,10 @@ Reduce data size to make it more efficient to run
 
 
 - Numerosity reduction: reduce no. of data objects (rows)
+    - Parametric methods
+        - Assume the data fits a certain model
+        - Estimate model parameters using regression methods (linear, multi-linear, log-linear)
+    - Non-parametric methods
+        - Do not assume a cetain model
+        - Use fewer/smaller data representations
+
