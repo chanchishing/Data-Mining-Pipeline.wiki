@@ -54,3 +54,22 @@
   The chi-square statistic is used to calculate a p-value. The p-value represents the probability of observing the data (or more extreme data) if the variables were truly independent. A small p-value (typically less than 0.05) suggests that the observed relationship is not likely due to chance, and we reject the null hypothesis of independence (**not corelated**). 
 
 - Correlation does **NOT** imply causality
+
+## Data Transformation ##
+
+- Smoothing: noise removal/reduction
+- Aggregation e.g. cites => states (n-to-1)
+- Generalization e.g. city => state (1-to-1)
+- Normalization: feature scaling
+- Discretization: continuous => intervals
+- Attribute construction: new attribute from existing ones
+
+## Normalization ##
+
+- Min-max normalization
+
+  Map attribute values from attribute [min, max] to [min',max']; Depends on application, $max'$ and $min'$ are often 1 and 0
+
+  $v'=\dfrac{v-min}{max-min} \ (max'-min')+min'$
+
+
