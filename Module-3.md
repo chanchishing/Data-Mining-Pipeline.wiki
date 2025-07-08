@@ -86,3 +86,12 @@
 
 - Continuous => intervals
 - Split or merge
+- Supervised or unsupervised
+   - Unsupervised Discretization (without pre-determined class labels)
+     - Binning and histogram analysis (equal width, equal frequency)
+     - Clustering analysis
+     - Intuitive partitioning 
+
+   - Supervised Discretization  (with pre-determined class labels)
+     - Entropy-based interval splitting (lower entropy mean "purer" class distribution)
+     - $\chi^2$ analysis-based interval merging (lower $\chi^2$ means class interval is independent)
