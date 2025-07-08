@@ -64,7 +64,7 @@
 - Discretization: continuous => intervals
 - Attribute construction: new attribute from existing ones
 
-## Normalization ##
+### Normalization ###
 
 - Min-max normalization
 
@@ -81,3 +81,7 @@
 - z-score normalization (Standardization)
 
   $v'=\dfrac{v-mean}{standard\ deviation}$
+
+### Discretization ###
+
+- Continuous => intervals
