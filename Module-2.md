@@ -45,9 +45,12 @@
 
 - Similarity for Normal and Binary Attributes
 
- - Nominal Attributes
-   - Similarity $d(i,j)=1$ if $i=j$; otherwise $d(i,j)=0$, diagonal of Similarity Matrix will be always 1
-   - Dissimilarity $ds(i,j)=1$ if $i \ne j$; otherwise $ds(i,j)=0$, , diagonal of Dissimilarity Matrix will be always 0
-   - Customized Similarity, e.g. white is similar to silver but not similar to red. Customized Similarity may applicable depends on different application settings
+  - Nominal Attributes
+    - Similarity $d(i,j)=1$ if $i=j$; otherwise $d(i,j)=0$, diagonal of Similarity Matrix will be always 1
+    - Dissimilarity $ds(i,j)=1$ if $i \ne j$; otherwise $ds(i,j)=0$, , diagonal of Dissimilarity Matrix will be always 0
+    - Customized Similarity, e.g. white is similar to silver but not similar to red. Customized Similarity may applicable depends on different application settings
+
+  - Binary Attributes
+    - if the Attribute is Symmetric (equal chance of Y or N), Similarity can be calculated same as Nominal Attributes or using **Hamming Distance**, the number of attributes at which the values are different smaller Hamming Distance the data objects are more similar.
 
 - Similarity for Ordinal, Numeric, Mixed Attributes
