@@ -53,6 +53,11 @@ A lattice, in this context, is a specific arrangement of these cuboids for multi
 - Partial materialization: heuristically pre-compute some cuboids and cells
    - Iceberg Cube: Provide minimum support, only compute cuboid cells that are above certain threshold (e.g. >$10K in sales)
    - Multiway Array Aggregation:
-       - Bottom-up computation, start from base cuboid
-       - Simultaneously aggregate along multiple dimensions
+       - Bottom-up computation, start from base cuboid (ABC)
+       - Simultaneously aggregate along multiple dimensions (ABC => AB, AC BC)
+       - Until Full cube materialization (not suitable for high dimension) 
+   - Top-down computation:
+       - Starting from all
+       - Iceberg pruning , divide dimensions into partitions while > threshold
+
 
