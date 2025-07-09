@@ -62,6 +62,9 @@ A lattice, in this context, is a specific arrangement of these cuboids for multi
    - Bottom-up computation & top-down expansion of shared dimensions
 
 #### Data Warehouse Architecture ####
+
+Data Source=> Staging area => Warehouse => Data Marts => Users
+
 - Data Sources
    - Flat files
    - Operational systems
