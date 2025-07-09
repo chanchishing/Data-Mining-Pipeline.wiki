@@ -59,5 +59,6 @@ A lattice, in this context, is a specific arrangement of these cuboids for multi
    - Top-down computation:
        - Starting from all
        - Iceberg pruning , divide dimensions into partitions while > threshold
+   - Bottom-up computation & top-down expansion of shared dimensions
 
 
