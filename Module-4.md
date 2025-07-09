@@ -63,14 +63,17 @@ A lattice, in this context, is a specific arrangement of these cuboids for multi
 
 #### Data Warehouse Architecture ####
 
-Data Source=> Staging area => Warehouse => Data Marts => Users
+Data Sources => Staging area => Warehouse => Data Marts => Users
 
 - Data Sources
    - Flat files
    - Operational systems
    - CRM, ERP
    - Structured, semi-structured, unstructured
-- Staging  (ETL)
+- Staging (ETL)
    - **E**xtrct data from various data sources
    - **T**ransform data
    - **L**oad data into the data warehouse
+- Warehouse
+   - Raw data, meta-data, summary data
+   - Data
