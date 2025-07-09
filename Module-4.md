@@ -16,3 +16,7 @@
   |**Source of data**  | Operational data; OLTP's are the original source of the data  | Consolidation data   |
   |**Purpose of data**  | To control and run fundamental business tasks   | To help with planning, problem solving, and decision support   |
   |**What the data Reveals**  | A snapshot of ongoing business process | Multi-dimensional views of various  kinds of business activities|
+  |**Inserts and Updates**  | Short and fast inserts and updates initiated by end user | Periodic long-running|  batch jobs refresh the data |
+  |**Queries**  | Relatively standardized and simple queries Returning relatively few records | Often complex queries involving aggregations |
+  |**Processing Speed**  | Typically  very  fast | Depends on the amount of data involved; batch data refreshes and complex queries may take many hours; query speed can be improved by creating indexes |
+  |**Space Requirement**  |  |  |
