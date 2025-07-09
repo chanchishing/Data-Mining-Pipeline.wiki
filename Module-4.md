@@ -46,3 +46,13 @@ A cuboid is a multidimensional structure that aggregates data based on different
 
 #### Lattice Cuboids ####
 A lattice, in this context, is a specific arrangement of these cuboids for multidimensional data analysis, where each "cuboid" represents a different combination of dimensions. It's essentially a way to organize and access pre-calculated aggregations (group-bys) of data, allowing for efficient online analytical processing (OLAP). 
+
+#### Data Cube Materialization ####
+- Full materialization: pre-compute all cuboids and cells
+- No materialization: no precomputation, on-demand
+- Partial materialization: heuristically pre-compute some cuboids and cells
+   - Iceberg Cube: Provide minimum support, only compute cuboid cells that are above certain threshold (e.g. >$10K in sales)
+   - Multiway Array Aggregation:
+       - Bottom-up computation, start from base cuboid
+       - Simultaneously aggregate along multiple dimensions
+
