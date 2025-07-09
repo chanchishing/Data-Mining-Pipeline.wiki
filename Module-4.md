@@ -10,8 +10,8 @@
 - Online Analytical Processing (OLAP): Complex queries on historical data and decision making
 
 
-  |     | OLTP | OLAP |
-  |     | (Operational System) | (Data Warehose) |
+
+  |     | OLTP (Operational System) | OLAP (Data Warehouse) |
   |-----|-----|-----|
   |**Source of data**  | Operational data; OLTP's are the original source of the data  | Consolidation data   |
   |**Purpose of data**  | To control and run fundamental business tasks   | To help with planning, problem solving, and decision support   |
