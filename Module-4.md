@@ -76,4 +76,7 @@ Data Sources => Staging area => Warehouse => Data Marts => Users
    - **L**oad data into the data warehouse
 - Warehouse
    - Raw data, meta-data, summary data
-   - Data
+   - Data marts: subsets with specific focuses
+   - Supports analysis, reports, data mining
+   - Cloud-based Data Wareouse
+      - Scalability, elasticity (e.g. Snowflake)
