@@ -61,4 +61,13 @@ A lattice, in this context, is a specific arrangement of these cuboids for multi
        - Iceberg pruning , divide dimensions into partitions while > threshold
    - Bottom-up computation & top-down expansion of shared dimensions
 
-
+#### Data Warehouse Architecture ####
+- Data Sources
+   - Flat files
+   - Operational systems
+   - CRM, ERP
+   - Structured, semi-structured, unstructured
+- Staging  (ETL)
+   - **E**xtrct data from various data sources
+   - **T**ransform data
+   - **L**oad data into the data warehouse
