@@ -29,3 +29,14 @@
 - Star Schema: one fact table multiple dimension tables
 - Snowflake Schema: one fact table multiple levels of dimension tables
 - Fact Constellation Schema: Multiple fact tables shared dimension tables, e.g. Sales, Shipping table (Fact table) shares the Item table (dimension table)
+
+### Data Cube ###
+- Multi-dimensional data model
+  - Dimensions: cube attribute (e.g. year, product, color)
+  - Facts: numeric measure (e.g. sales volume)
+  - Data Cube Operations
+     - roll-up: aggregation (daily=> monthly)
+     - drill-down : reverse of roll-up (North America=> USA, Mexico,...)
+     - pivot: rotate (<country, item> => <item, country>)
+     - slicing: select along a single dimension (country="USA")
+     - dicing: select along multiple dimensions (country="USA", year="2011-2020")
