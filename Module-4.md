@@ -40,3 +40,9 @@
      - pivot: rotate (<country, item> => <item, country>)
      - slicing: select along a single dimension (country="USA")
      - dicing: select along multiple dimensions (country="USA", year="2011-2020")
+
+#### Cuboid ####
+A cuboid is a multidimensional structure that aggregates data based on different combinations of dimensions. For example, if you have dimensions like time, product, and location, a cuboid could represent sales aggregated by time and product, another by time and location, and so on. 
+
+#### Lattice Cuboids ####
+A lattice, in this context, is a specific arrangement of these cuboids for multidimensional data analysis, where each "cuboid" represents a different combination of dimensions. It's essentially a way to organize and access pre-calculated aggregations (group-bys) of data, allowing for efficient online analytical processing (OLAP). 
