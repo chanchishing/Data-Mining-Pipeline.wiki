@@ -22,3 +22,10 @@
   |**Space Requirements**  | Can be relatively small if historical data is achieved  | Larger due to the existence of aggregation structures and history data; requires more indexes than OLTP |
   |**Database Design**  | Highly normalized with many tables  | Typically de-normalized with fewer tables; use of start and/or snowflake schemas |
   |**Backup and Recovery**  | Backup religiously: operational data is critical to run the  business, data loss is likely to entail significant monetary loss and legal liability  | Instead of regular backups, some environments may consider simply reloading the OLTP data as recovery method |
+
+
+### Data Warehouse Model ###
+- Fact table (e.g. sales) vs dimension table (e.g. item)
+- Star Schema: one fact table multiple dimension tables
+- Snowflake Schema: one fact table multiple levels of dimension tables
+- Fact Constellation Schema: Multiple fact tables shared dimension tables, e.g. Sales, Shipping table (Fact table) shares the Item table (dimension table)
